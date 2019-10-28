@@ -11,9 +11,6 @@ In the Strategic Indicator Assessment Model Wiki you can find different kinds of
 <tr>
   <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_user_icon.png" width="50"><br>End Users</th>
   <td>    
-   <ul>
-    <li></li>
-   </ul>
   </td>
   <td>
    <ul>
@@ -52,10 +49,10 @@ In the Strategic Indicator Assessment Model Wiki you can find different kinds of
 <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png"  width="50"><br>Developers</th>
     <td>
-      <ul>
-        <li></li>
-      </ul>
     </td>
+    <td>
+    </td>
+
 </tr>
 </table>
 
