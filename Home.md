@@ -1,4 +1,4 @@
-# <img src="images/qrapids.png" width="30"> Q-Rapids Quality Requirements Generation
+# Q-Rapids Quality Stratetgic Indicators Assessment
 
 In the Strategic Indicator Assessment Model Wiki you can find different kinds of documentation according to your role.
 
