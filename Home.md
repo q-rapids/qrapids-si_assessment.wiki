@@ -39,10 +39,16 @@ In the Strategic Indicator Assessment Model Wiki you can find different kinds of
 <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png"  width="50"><br>Developers</th>
     <td>
+    <ul>
+      <li>[[How to deploy Qualitative SI Assessment RESTful services]]</li>
+      <li><a href="https://github.com/q-rapids/qrapids-si_assessment/issues">adding issues</a></li>
+    </ul>
     </td>
     <td>
+    <ul>
+      <li><a href="https://github.com/orgs/q-rapids/teams/q-rapids-connectors">Q-Rapids Connectors Team</a></li>
+    </ul>
     </td>
-
 </tr>
 </table>
 
